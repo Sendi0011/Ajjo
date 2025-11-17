@@ -1,7 +1,7 @@
 # Ajo 🌍  
 ### Bringing Africa’s Trusted Savings Circles Onchain  
 
-**Ajo** is a decentralized community savings and payout platform built on **Base**, designed to bring Africa’s age-old group savings system — known as *Ajo*, *Esusu*, *Stokvel*, or *Chama* — into the digital age.  
+**Ajo** is a decentralized community savings and payout platform built on **BlockDag**, designed to bring Africa’s age-old group savings system — known as *Ajo*, *Esusu*, *Stokvel*, or *Chama* — into the digital age.  
 It enables trusted circles to automate contributions, payouts, and transparency using smart contracts.  
 
 ---
@@ -130,10 +130,10 @@ By combining familiar community savings with blockchain’s automation and trans
 
 ## 🔗 Links  
 
-- **Live App:** [app.ajo.xyz](https://ajo-eight.vercel.app)
-- **GitHub:** [github.com/ajo-onchain](https://github.com/Sendi0011/Ajo)  
+- **Live App:** [app.ajo.xyz](https://ajjo-hl7s-60qprvepq-sendi-johns-projects.vercel.app/)
+- **GitHub:** [github.com/ajo-onchain](https://github.com/Sendi0011/Ajjo.git)  
 
 ---
 
 ### Built with ❤️ for African communities.  
-### Powered by Base.  
+### Powered by BlockDag.  
